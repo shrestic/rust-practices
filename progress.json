@@ -1,0 +1,1117 @@
+{
+  "roadmap_status": "awaiting_approval",
+  "rust_toolchain": {
+    "rustc": "1.100.1",
+    "cargo": "1.100.1",
+    "clippy": "0.1.100",
+    "rustfmt": "1.11.0"
+  },
+  "book": {
+    "url": "https://doc.rust-lang.org/book/",
+    "rust_version": "1.98.0",
+    "edition": "2024"
+  },
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Installation and Hello, World!",
+      "source": {
+        "book_sections": "1.1-1.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch01-01-installation.html",
+          "https://doc.rust-lang.org/book/ch01-02-hello-world.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 2,
+      "title": "Hello, Cargo!",
+      "source": {
+        "book_sections": "1.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch01-03-hello-cargo.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 3,
+      "title": "Programming a Guessing Game (project)",
+      "source": {
+        "book_sections": "2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 4,
+      "title": "Variables and Mutability",
+      "source": {
+        "book_sections": "3.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 5,
+      "title": "Data Types",
+      "source": {
+        "book_sections": "3.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch03-02-data-types.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 6,
+      "title": "Functions and Comments",
+      "source": {
+        "book_sections": "3.3-3.4",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html",
+          "https://doc.rust-lang.org/book/ch03-04-comments.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 7,
+      "title": "Control Flow",
+      "source": {
+        "book_sections": "3.5",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 8,
+      "title": "What is Ownership?",
+      "source": {
+        "book_sections": "4.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 9,
+      "title": "References and Borrowing",
+      "source": {
+        "book_sections": "4.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 10,
+      "title": "The Slice Type",
+      "source": {
+        "book_sections": "4.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch04-03-slices.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 11,
+      "title": "Defining and Instantiating Structs",
+      "source": {
+        "book_sections": "5.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch05-01-defining-structs.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 12,
+      "title": "An Example Program Using Structs",
+      "source": {
+        "book_sections": "5.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch05-02-example-structs.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 13,
+      "title": "Methods",
+      "source": {
+        "book_sections": "5.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch05-03-method-syntax.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 14,
+      "title": "Defining an Enum",
+      "source": {
+        "book_sections": "6.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 15,
+      "title": "The match Control Flow Construct",
+      "source": {
+        "book_sections": "6.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch06-02-match.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 16,
+      "title": "Concise Control Flow with if let and let...else",
+      "source": {
+        "book_sections": "6.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch06-03-if-let.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 17,
+      "title": "Packages, Crates and Defining Modules",
+      "source": {
+        "book_sections": "7.1-7.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch07-01-packages-and-crates.html",
+          "https://doc.rust-lang.org/book/ch07-02-defining-modules-to-control-scope-and-privacy.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 18,
+      "title": "Paths in the Module Tree",
+      "source": {
+        "book_sections": "7.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 19,
+      "title": "Bringing Paths into Scope with use, and Separating Modules into Files",
+      "source": {
+        "book_sections": "7.4-7.5",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html",
+          "https://doc.rust-lang.org/book/ch07-05-separating-modules-into-different-files.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 20,
+      "title": "Vectors",
+      "source": {
+        "book_sections": "8.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 21,
+      "title": "Strings",
+      "source": {
+        "book_sections": "8.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch08-02-strings.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 22,
+      "title": "Hash Maps",
+      "source": {
+        "book_sections": "8.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch08-03-hash-maps.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 23,
+      "title": "Unrecoverable Errors with panic!",
+      "source": {
+        "book_sections": "9.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch09-01-unrecoverable-errors-with-panic.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 24,
+      "title": "Recoverable Errors with Result",
+      "source": {
+        "book_sections": "9.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 25,
+      "title": "To panic! or Not to panic!",
+      "source": {
+        "book_sections": "9.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 26,
+      "title": "Generic Data Types",
+      "source": {
+        "book_sections": "10.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch10-01-syntax.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 27,
+      "title": "Traits: Defining Shared Behavior",
+      "source": {
+        "book_sections": "10.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch10-02-traits.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 28,
+      "title": "Lifetimes (part 1/2)",
+      "source": {
+        "book_sections": "10.3 part 1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 29,
+      "title": "Lifetimes (part 2/2)",
+      "source": {
+        "book_sections": "10.3 part 2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 30,
+      "title": "How to Write Tests",
+      "source": {
+        "book_sections": "11.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch11-01-writing-tests.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 31,
+      "title": "Running Tests and Test Organization",
+      "source": {
+        "book_sections": "11.2-11.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch11-02-running-tests.html",
+          "https://doc.rust-lang.org/book/ch11-03-test-organization.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 32,
+      "title": "I/O Project: Command Line Arguments and Reading a File (project)",
+      "source": {
+        "book_sections": "12.1-12.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch12-01-accepting-command-line-arguments.html",
+          "https://doc.rust-lang.org/book/ch12-02-reading-a-file.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 33,
+      "title": "I/O Project: Refactoring for Modularity and Error Handling (project)",
+      "source": {
+        "book_sections": "12.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch12-03-improving-error-handling-and-modularity.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 34,
+      "title": "I/O Project: TDD and Environment Variables (project)",
+      "source": {
+        "book_sections": "12.4-12.5",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch12-04-testing-the-librarys-functionality.html",
+          "https://doc.rust-lang.org/book/ch12-05-working-with-environment-variables.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 35,
+      "title": "I/O Project: Redirecting Errors to Standard Error (project)",
+      "source": {
+        "book_sections": "12.6",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch12-06-writing-to-stderr-instead-of-stdout.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 36,
+      "title": "Closures",
+      "source": {
+        "book_sections": "13.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch13-01-closures.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 37,
+      "title": "Processing a Series of Items with Iterators",
+      "source": {
+        "book_sections": "13.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch13-02-iterators.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 38,
+      "title": "Improving the I/O Project, and Loops vs. Iterators Performance",
+      "source": {
+        "book_sections": "13.3-13.4",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch13-03-improving-our-io-project.html",
+          "https://doc.rust-lang.org/book/ch13-04-performance.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 39,
+      "title": "Release Profiles and Publishing to Crates.io",
+      "source": {
+        "book_sections": "14.1-14.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch14-01-release-profiles.html",
+          "https://doc.rust-lang.org/book/ch14-02-publishing-to-crates-io.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 40,
+      "title": "Cargo Workspaces, cargo install, Custom Commands",
+      "source": {
+        "book_sections": "14.3-14.5",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html",
+          "https://doc.rust-lang.org/book/ch14-04-installing-binaries.html",
+          "https://doc.rust-lang.org/book/ch14-05-extending-cargo.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 41,
+      "title": "Box<T>",
+      "source": {
+        "book_sections": "15.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch15-01-box.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 42,
+      "title": "Treating Smart Pointers Like References (Deref)",
+      "source": {
+        "book_sections": "15.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch15-02-deref.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 43,
+      "title": "Drop Trait",
+      "source": {
+        "book_sections": "15.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch15-03-drop.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 44,
+      "title": "Rc<T>",
+      "source": {
+        "book_sections": "15.4",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch15-04-rc.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 45,
+      "title": "RefCell<T> and Interior Mutability",
+      "source": {
+        "book_sections": "15.5",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch15-05-interior-mutability.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 46,
+      "title": "Reference Cycles Can Leak Memory",
+      "source": {
+        "book_sections": "15.6",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 47,
+      "title": "Using Threads",
+      "source": {
+        "book_sections": "16.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch16-01-threads.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 48,
+      "title": "Message Passing",
+      "source": {
+        "book_sections": "16.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch16-02-message-passing.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 49,
+      "title": "Shared-State Concurrency",
+      "source": {
+        "book_sections": "16.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch16-03-shared-state.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 50,
+      "title": "Send and Sync",
+      "source": {
+        "book_sections": "16.4",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch16-04-extensible-concurrency-sync-and-send.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 51,
+      "title": "Futures and the Async Syntax",
+      "source": {
+        "book_sections": "17.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch17-01-futures-and-syntax.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 52,
+      "title": "Applying Concurrency with Async",
+      "source": {
+        "book_sections": "17.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch17-02-concurrency-with-async.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 53,
+      "title": "Working With Any Number of Futures",
+      "source": {
+        "book_sections": "17.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch17-03-more-futures.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 54,
+      "title": "Streams",
+      "source": {
+        "book_sections": "17.4",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch17-04-streams.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 55,
+      "title": "Traits for Async, and Futures, Tasks, Threads",
+      "source": {
+        "book_sections": "17.5-17.6",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch17-05-traits-for-async.html",
+          "https://doc.rust-lang.org/book/ch17-06-futures-tasks-threads.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 56,
+      "title": "Characteristics of Object-Oriented Languages",
+      "source": {
+        "book_sections": "18.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch18-01-what-is-oo.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 57,
+      "title": "Trait Objects",
+      "source": {
+        "book_sections": "18.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch18-02-trait-objects.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 58,
+      "title": "Implementing an Object-Oriented Design Pattern",
+      "source": {
+        "book_sections": "18.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch18-03-oo-design-patterns.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 59,
+      "title": "All the Places Patterns Can Be Used",
+      "source": {
+        "book_sections": "19.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch19-01-all-the-places-for-patterns.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 60,
+      "title": "Refutability",
+      "source": {
+        "book_sections": "19.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch19-02-refutability.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 61,
+      "title": "Pattern Syntax",
+      "source": {
+        "book_sections": "19.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 62,
+      "title": "Unsafe Rust",
+      "source": {
+        "book_sections": "20.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 63,
+      "title": "Advanced Traits",
+      "source": {
+        "book_sections": "20.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch20-02-advanced-traits.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 64,
+      "title": "Advanced Types, Functions and Closures",
+      "source": {
+        "book_sections": "20.3-20.4",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch20-03-advanced-types.html",
+          "https://doc.rust-lang.org/book/ch20-04-advanced-functions-and-closures.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 65,
+      "title": "Macros",
+      "source": {
+        "book_sections": "20.5",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch20-05-macros.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 66,
+      "title": "Web Server: Single-Threaded (project)",
+      "source": {
+        "book_sections": "21.1",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch21-01-single-threaded.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 67,
+      "title": "Web Server: Multithreaded (project)",
+      "source": {
+        "book_sections": "21.2",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch21-02-multithreaded.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    },
+    {
+      "id": 68,
+      "title": "Web Server: Graceful Shutdown and Cleanup (project)",
+      "source": {
+        "book_sections": "21.3",
+        "urls": [
+          "https://doc.rust-lang.org/book/ch21-03-graceful-shutdown-and-cleanup.html"
+        ]
+      },
+      "status": "planned",
+      "review_version": 0,
+      "theory_rewrites": 0,
+      "study_date": null,
+      "slack_links": {},
+      "gradings": []
+    }
+  ]
+}
