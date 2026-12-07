@@ -1,0 +1,4 @@
+[package]
+name = "lesson_01_installation_and_hello_world_v1"
+version = "0.1.0"
+edition = "2024"
