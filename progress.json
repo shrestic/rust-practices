@@ -22,7 +22,7 @@
           "https://doc.rust-lang.org/book/ch01-02-hello-world.html"
         ]
       },
-      "status": "in_progress",
+      "status": "done",
       "review_version": 0,
       "theory_rewrites": 0,
       "study_date": "2026-12-07",
@@ -31,7 +31,25 @@
         "theory": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796612773882539",
         "exercises": "https://the-home-labworkspace.slack.com/archives/C0CPLCBV8H3/p1796612781209849"
       },
-      "gradings": [],
+      "gradings": [
+        {
+          "version": 1,
+          "date": "2026-12-07",
+          "commit": "8ed217a",
+          "score": 7.75,
+          "tests_passed": "3/4",
+          "clippy_warnings": 0,
+          "fmt_ok": true,
+          "per_exercise": {
+            "ex01": 1,
+            "ex02": 1.5,
+            "ex03": 1.5,
+            "ex04": 1.75,
+            "ex05": 2
+          },
+          "notes": "ex01 extra space in 'Hello, world !'; ex02/03 skipped uncomment-and-fix process; ex04 F half; build artifact committed at repo root (out of scope)"
+        }
+      ],
       "exercise_version": 1
     },
     {
