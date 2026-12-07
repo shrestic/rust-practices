@@ -63,12 +63,13 @@
       },
       "status": "done",
       "review_version": 0,
-      "theory_rewrites": 0,
+      "theory_rewrites": 1,
       "study_date": "2026-12-07",
       "slack_links": {
         "request": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796629651386949",
         "theory": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796630080004719",
-        "exercises": "https://the-home-labworkspace.slack.com/archives/C0CPLCBV8H3/p1796630087156539"
+        "exercises": "https://the-home-labworkspace.slack.com/archives/C0CPLCBV8H3/p1796630087156539",
+        "theory_rewrite_1": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796656686383319"
       },
       "gradings": [
         {

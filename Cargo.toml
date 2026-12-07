@@ -1,3 +1,3 @@
 [workspace]
 resolver = "3"
-members = ["lesson-01-installation-and-hello-world/v1", "lesson-02-hello-cargo/v1"]
+members = ["lesson-01-installation-and-hello-world/v1", "lesson-02-hello-cargo/v1","lesson-02-hello-cargo/v1/legacy_greeter"]
