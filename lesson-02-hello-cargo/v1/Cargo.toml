@@ -1,0 +1,4 @@
+[package]
+name = "lesson_02_hello_cargo_v1"
+version = "0.1.0"
+edition = "2024"
