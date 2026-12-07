@@ -22,9 +22,8 @@
 //! giữa code của mày và bản chuẩn. Đọc diff đó để biết còn sai chỗ nào.
 //! Lưu ý: lúc chưa sửa, lệnh `cargo fmt --check` FAIL là đúng ý đồ.
 
-fn  main( )
-{
-println!("Hello, world!") ;println!( "Rust is fast." );
-        println!("Rust is safe.")
-            ;
-    }
+fn main() {
+    println!("Hello, world!");
+    println!("Rust is fast.");
+    println!("Rust is safe.");
+}

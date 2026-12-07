@@ -24,5 +24,7 @@
 //! (nhớ xoá file `exercise_01_basic` sinh ra sau khi thử xong).
 
 fn main() {
-    todo!()
+    println!("Hello, world !");
+    println!("I am learning Rust.");
+    println!("Rust is compiled ahead of time.");
 }

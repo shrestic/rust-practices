@@ -27,5 +27,9 @@
 // LỖI 2:
 
 fn main() {
-    todo!()
+    println!("Hello, world!");
+    println!("Statements end with a semicolon.");
 }
+
+//LỖI 1: Lỗi unclosed delimiter nghĩa là hàm main của ta thiếu dấu ngoặc nhọn. Sửa là thêm } vào
+//LỖI 2: Thiếu ; ở dòng 30 có nghĩa là end một cái statement ở ngữ cảnh này thì phải thêm vào

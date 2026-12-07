@@ -28,5 +28,8 @@
 // TRẢ LỜI:
 
 fn main() {
-    todo!()
+    println!("Hello, world!");
+    println!("println! is a macro, not a function.");
+
+    // Trả lời: Ta không biết, nhưng ở ngữ cảnh này nếu không gọi marco thì mặc định rust sẽ gọi println là 1 funtion thường nhưng println mình chưa định nghĩa ở đâu cả. Nên rust sẽ bắt lỗi
 }

@@ -42,11 +42,11 @@
 //! ## F
 //! Trên Linux, thư mục chỉ có `main.rs` (đoạn A). Chạy `rustc main.rs` xong, `ls` thấy những file nào?
 
-// ĐÁP ÁN A:
-// ĐÁP ÁN B:
-// ĐÁP ÁN C:
-// ĐÁP ÁN D:
-// ĐÁP ÁN E:
-// ĐÁP ÁN F:
+// ĐÁP ÁN A: Có, in ra Hello, world!
+// ĐÁP ÁN B: Có, nhưng nó in ra 2 dòng. Dòng thứ 1 là Hello,. Dòng thứ 2 là world!
+// ĐÁP ÁN C: Ko, tại vì chữ M viết hoa
+// ĐÁP ÁN D: Có, vẫn chạy được. In ra 3 dòng Rust, is và fast
+// ĐÁP ÁN E: Vẫn kết quả cũ tại nó cái file main.rs của tao đã có chạy compline rustc mới đâu đâm ra cái file binary của ta vãn là bản cũ
+// ĐÁP ÁN F: Ta ko chắc nhưng sẽ có 1 file là binary thôi
 
 fn main() {}
