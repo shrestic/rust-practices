@@ -11,7 +11,7 @@
 //! 2. Tạo `legacy_greeter/Cargo.toml` bằng một lệnh Cargo (đừng tự viết tay).
 //!    Package phải tên `legacy_greeter`.
 //!    Đọc KỸ output của lệnh. Nếu Cargo in `warning`, làm theo gợi ý ĐẦU TIÊN của nó
-//!    (sửa `Cargo.toml` ở gốc repo) để bước 3 chạy được. Repo này là một "workspace"
+//!    (sửa `Cargo.toml` ở gốc repo) để bước 3 chạy được. Repo này là một "carworkspace"
 //!    (gom nhiều package dùng chung một thư mục `target/`); chương 14 mới học kỹ,
 //!    giờ chỉ cần làm theo đúng lời Cargo.
 //! 3. Chạy `cargo run -p legacy_greeter`, phải in ra `Hello from a legacy project!`.
@@ -33,5 +33,7 @@
 // RUNNING:
 // FINISHED:
 // VÌ SAO:
+
+// Làm xong rồi. Nhát update quá
 
 fn main() {}

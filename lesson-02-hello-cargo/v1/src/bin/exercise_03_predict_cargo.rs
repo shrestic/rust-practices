@@ -35,13 +35,13 @@
 //! Trong `demo/` có `Cargo.toml`, `Cargo.lock`, `src/`, `target/`, `.gitignore`.
 //! File/thư mục nào mày sẽ tự tay sửa? Cái nào không bao giờ sửa tay? Cái nào không commit?
 
-// ĐÁP ÁN A:
-// ĐÁP ÁN B:
-// ĐÁP ÁN C:
-// ĐÁP ÁN D:
-// ĐÁP ÁN E:
-// ĐÁP ÁN F:
-// ĐÁP ÁN G:
-// ĐÁP ÁN H:
+// ĐÁP ÁN A: Có Cargo.lock, Cargo.toml, .gitignore, /src và /target
+// ĐÁP ÁN B: Ta nghĩ có á. Đoán thôi !!!
+// ĐÁP ÁN C: Vãn là "Hello, World !". Tại sửa mà ko chạy cargo build hay cargo run mà
+// ĐÁP ÁN D: Có chứ
+// ĐÁP ÁN E: Trong /tmp/cargo-try/demo/src nó có file define .toml thì chạy. Còn ở ngoài ko chạy được
+// ĐÁP ÁN F: Ta nghĩ có á. Nếu muốn có thì git init
+// ĐÁP ÁN G: Đù ko biết á. Chắc là cargo build
+// ĐÁP ÁN H:src/ và gitignore` và Cargo.toml. Còn lại ko tự tay sửa. Ko commit lên đó là target/
 
 fn main() {}

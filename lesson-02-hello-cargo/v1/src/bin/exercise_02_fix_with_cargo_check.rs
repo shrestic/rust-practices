@@ -23,15 +23,15 @@
 //! Câu hỏi thêm (`// TRẢ LỜI 2:`): đang sửa lỗi thế này, vì sao nên dùng `cargo check`
 //! thay cho `cargo build`?
 
-// fn mian() {
-//     println("Cargo builds my code.");
-//     println!("cargo check is fast.")
-//     println!("cargo run builds, then runs.");
-// }
-
-// TRẢ LỜI 1:
-// TRẢ LỜI 2:
-
 fn main() {
-    todo!()
+    println!("Cargo builds my code.");
+    println!("cargo check is fast.");
+    println!("cargo run builds, then runs.");
 }
+
+// TRẢ LỜI 1: Có 3 lỗi: Tên mian phải là main. println phải là println!. println! thứ 2 phải có ;
+// TRẢ LỜI 2:  cargo check nó chắc trước khi complie thôi nó chưa có build code. Còn  cargo build là nó check nó build code luôn
+
+// fn main() {
+//     todo!()
+// }

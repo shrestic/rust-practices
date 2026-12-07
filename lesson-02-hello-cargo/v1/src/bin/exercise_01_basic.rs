@@ -24,8 +24,12 @@
 //! Chạy `cargo run --bin exercise_01_basic` hai lần liên tiếp, không sửa gì.
 //! Lần hai có dòng `Compiling` không? Ghi vào `// TRẢ LỜI:` bên dưới, kèm lý do.
 
-// TRẢ LỜI:
+// TRẢ LỜI: Không, tại vì lệnh run đầu tiên đã build + run. Mà build chinh là complie. Mà tao chả sửa gi cả nên lần run thứ 2 nó ko có complie gì hết
 
 fn main() {
-    todo!()
+    println!("cargo new creates a project 123.");
+    println!("cargo check checks the code without making a binary.");
+    println!("cargo build puts the binary in target/debug.");
+    println!("cargo run builds if needed, then runs.");
+    println!("cargo build --release puts the binary in target/release.");
 }
