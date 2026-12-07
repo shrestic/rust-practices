@@ -1,5 +1,5 @@
 {
-  "roadmap_status": "awaiting_approval",
+  "roadmap_status": "approved",
   "rust_toolchain": {
     "rustc": "1.100.1",
     "cargo": "1.100.1",
@@ -25,8 +25,10 @@
       "status": "planned",
       "review_version": 0,
       "theory_rewrites": 0,
-      "study_date": null,
-      "slack_links": {},
+      "study_date": "2026-12-07",
+      "slack_links": {
+        "schedule": "https://the-home-labworkspace.slack.com/archives/C0CPC8EU98E/p1796611180367869"
+      },
       "gradings": []
     },
     {
