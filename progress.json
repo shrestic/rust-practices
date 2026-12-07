@@ -61,12 +61,17 @@
           "https://doc.rust-lang.org/book/ch01-03-hello-cargo.html"
         ]
       },
-      "status": "planned",
+      "status": "in_progress",
       "review_version": 0,
       "theory_rewrites": 0,
-      "study_date": null,
-      "slack_links": {},
-      "gradings": []
+      "study_date": "2026-12-07",
+      "slack_links": {
+        "request": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796629651386949",
+        "theory": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796630080004719",
+        "exercises": "https://the-home-labworkspace.slack.com/archives/C0CPLCBV8H3/p1796630087156539"
+      },
+      "gradings": [],
+      "exercise_version": 1
     },
     {
       "id": 3,
