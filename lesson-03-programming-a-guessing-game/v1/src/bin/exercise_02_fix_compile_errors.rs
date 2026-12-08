@@ -1,61 +1,50 @@
-//! # 🟢 Bài 02 — Sửa lỗi compile, từng lượt một
+//! # 🟡 Bài 02 — Chương trình cộng chi tiêu không compile
 //!
-//! Đoạn code comment bên dưới là game "một lần đoán" với số bí mật cố định là 42.
-//! Nó KHÔNG compile. Việc của mày:
-//!
-//! 1. Xoá hàm `main` có `todo!()` ở cuối file, rồi bỏ comment đoạn code (bỏ `// ` ở đầu mỗi dòng).
-//! 2. Chạy `cargo check --bin exercise_02_fix_compile_errors`.
-//! 3. Ghi lại lượt lỗi ĐẦU TIÊN vào `// LƯỢT 1:` (mã lỗi + số dòng của từng lỗi), rồi sửa.
-//! 4. Chạy lại `cargo check`. Còn lỗi mới thì ghi vào `// LƯỢT 2:`, sửa, lặp lại tới khi hết lỗi.
-//!    Có lỗi chỉ hiện ra SAU KHI mày sửa xong lỗi khác; ghi đúng lượt nó xuất hiện.
-//!
-//! Luật:
-//! - Không đổi chuỗi in ra, không đổi số 42.
-//! - Được thêm dòng `use ...` và thêm đúng MỘT dòng code mới (dòng đổi kiểu), đặt ngay trước
-//!   `println!("You guessed: {guess}");`.
-//! - Sửa xong, gõ `50` thì output phải đúng như sau (không có dòng trống thừa):
+//! Chương trình đọc mỗi dòng một khoản tiền (số nguyên không âm) tới khi hết stdin,
+//! so tổng với hạn mức 100 rồi in:
 //!
 //! ```text
-//! Guess the number!
-//! Please input your guess.
-//! You guessed: 50
-//! Too big!
+//! under | over | exact     (một trong ba)
+//! total: <tổng>
 //! ```
 //!
-//! Kiểm tra:
+//! Dòng không phải số thì bỏ qua.
+//!
+//! Bỏ comment code bên dưới (xoá `main` có `todo!()`), sửa tới khi đúng mô tả.
+//! Với MỖI mã lỗi compiler báo, ghi một dòng: Rust chặn cái gì, và nếu viết y vậy bằng Python
+//! thì chuyện gì xảy ra, vào lúc nào.
 //!
 //! ```text
 //! cargo test -p lesson_03_programming_a_guessing_game_v1 --test test_exercise_02
 //! ```
 
-// LƯỢT 1:
-// LƯỢT 2:
-// LƯỢT 3:
+// GHI CHÚ:
 
 // use std::io;
 //
 // fn main() {
-//     println!("Guess the number!");
+//     let total = 0;
 //
-//     let secret_number = 42;
-//
-//     println!("Please input your guess.");
-//
-//     let guess = String::new();
-//
-//     io::stdin()
-//         .read_line(&guess)
-//         .expect("Failed to read line");
-//
-//     println!("You guessed: {guess}");
-//
-//     match guess.cmp(&secret_number) {
-//         Ordering::Less => println!("Too small!"),
-//         Ordering::Greater => println!("Too big!"),
-//         Ordering::Equal => println!("You win!"),
+//     loop {
+//         let line = String::new();
+//         let bytes = io::stdin().read_line(&line).expect("Failed to read line");
+//         if bytes == 0 {
+//             break;
+//         }
+//         let amount: u32 = match line.trim().parse() {
+//             Ok(value) => value,
+//         };
+//         total = total + amount;
 //     }
+//
+//     let limit = "100";
+//     match total.cmp(&limit) {
+//         Ordering::Less => println!("under"),
+//         Ordering::Greater => println!("over"),
+//     }
+//     println!("total: {total}");
 // }
 
 fn main() {
-    todo!("xoá hàm main này, bỏ comment code ở trên rồi sửa")
+    todo!()
 }
