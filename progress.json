@@ -108,10 +108,28 @@
         "request": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796657184511899",
         "theory": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796664671568389",
         "exercises": "https://the-home-labworkspace.slack.com/archives/C0CPLCBV8H3/p1796664672120669",
-        "reminder_2026-12-08": "https://the-home-labworkspace.slack.com/archives/C0CPC8EU98E/p1796699401752309"
+        "reminder_2026-12-08": "https://the-home-labworkspace.slack.com/archives/C0CPC8EU98E/p1796699401752309",
+        "sub_theory_string_vs_str": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796721505761069"
       },
       "gradings": [],
-      "exercise_version": 1
+      "exercise_version": 1,
+      "sub_theories": [
+        {
+          "slug": "string-vs-str",
+          "title": "String vs &str",
+          "file": "lesson-03-sub-string-vs-str.html",
+          "date": "2026-12-08",
+          "sources": [
+            "https://lobste.rs/s/cbvnzl/string_vs_str",
+            "https://blog.sulami.xyz/posts/string-vs-str/",
+            "https://doc.rust-lang.org/book/ch04-03-slices.html",
+            "https://doc.rust-lang.org/book/ch08-02-strings.html"
+          ],
+          "request": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796664671568389",
+          "rewrites": 0,
+          "slack": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796721505761069"
+        }
+      ]
     },
     {
       "id": 4,
