@@ -37,6 +37,62 @@
 //! cargo test -p lesson_03_programming_a_guessing_game_v1 --test test_exercise_01
 //! ```
 
+// use core::num;
+use std::io;
+
 fn main() {
-    todo!()
+    let mut nums: Vec<i32> = Vec::new();
+    let mut bad: i32 = 0;
+    // let mut input: String = String::new();
+
+    for line in io::stdin().lines() {
+        let text = line.expect("Error while reading input");
+
+        if text == "done" {
+            break;
+        }
+        if text.is_empty() {
+            continue;
+        }
+
+        // C1
+        // match text.parse::<i32>() {
+        //     Ok(num) => {
+        //         if num < 0 {
+
+        //         }
+        //         &mut nums.push(num);
+        //     }
+        //     Err(_) => {}
+        // }
+
+        let valid_num = text
+            .parse::<i32>()
+            .map_err(|_| ())
+            .and_then(|n| if n >= 0 { Ok(n) } else { Err(()) });
+
+        match valid_num {
+            Ok(n) => {
+                nums.push(n);
+            }
+            Err(_) => bad += 1,
+        }
+        // C2
+        // if let Ok(n) = text.parse::<i32>()
+        //     && n >= 0
+        // {
+        //     nums.push(n);
+        // } else {
+        //     bad += 1;
+        // }
+    }
+    println!("count:{}", nums.len());
+    println!("bad: {bad}");
+    if nums.is_empty() {
+        println!("sum:{}", nums.iter().sum::<i32>());
+        println!("min:{}", nums.iter().min().unwrap());
+        println!("max:{}", nums.iter().max().unwrap());
+    } else {
+        println!("no data")
+    }
 }

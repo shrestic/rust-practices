@@ -131,6 +131,18 @@
           "request": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796664671568389",
           "rewrites": 0,
           "slack": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796721505761069"
+        },
+        {
+          "slug": "python-to-rust-notes",
+          "title": "Python to Rust basics notes",
+          "file": "lesson-03-sub-python-to-rust-notes.html",
+          "date": "2026-12-10",
+          "sources": [
+            "https://doc.rust-lang.org/book/",
+            "https://doc.rust-lang.org/std/"
+          ],
+          "request": "https://the-home-labworkspace.slack.com/archives/C0CQL26A3SL/p1796890523290509",
+          "rewrites": 0
         }
       ],
       "exercise_rewrites": 1
